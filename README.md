@@ -1,5 +1,3 @@
-# zend-opdump
-
 The property we exploit
 -----------------------
 
